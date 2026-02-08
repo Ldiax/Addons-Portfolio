@@ -25,7 +25,7 @@ const addons: Addon[] = [
     title: "Torch Mobs Alert",
     description:
       "An addon that sends an alert about enemy mobs to protect your base; you place a special torch, and it warns you when a mob approaches.",
-    video: "/torch-mobs-alert.mp4",
+    video: "torch-mobs-alert.mp4",
     downloadUrl: "https://github.com/Ldiax/SpecialTorch",
   },
   {
@@ -33,7 +33,7 @@ const addons: Addon[] = [
     title: "Alchemy Totem",
     description:
       "A totem that when you right click it with a potion, it will give the effect of it to nearby players.",
-    video: "/alchemy-totem.mp4",
+    video: "alchemy-totem.mp4",
     downloadUrl: "https://github.com/Ldiax/Alchemy-Totem",
   },
   {
@@ -41,7 +41,7 @@ const addons: Addon[] = [
     title: "Vein Mining",
     description:
       "When you find ores, mine them all at once, fully optimized by mining 1 block per tick.",
-    video: "/vein-mining.mp4",
+    video: "vein-mining.mp4",
     downloadUrl: "https://github.com/Ldiax/VeinMining",
   },
 ];

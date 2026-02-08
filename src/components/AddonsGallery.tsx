@@ -46,6 +46,7 @@ const addons: Addon[] = [
   },
 ];
 
+
 const AddonsGallery = () => {
   const [selectedAddon, setSelectedAddon] = useState<Addon | null>(null);
   const modalVideoRef = useRef<HTMLVideoElement>(null);
